@@ -1,0 +1,21 @@
+name: javaoop-variant4
+services:
+  database:
+    image: postgres:17.7
+    environment:
+      POSTGRES_DB: personnel
+      POSTGRES_USER: coursework
+      POSTGRES_PASSWORD: coursework-local
+    ports:
+      - "127.0.0.1:5438:5432"
+    volumes:
+      - personnel-data:/var/lib/postgresql/data
+      - ./database/01-schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./database/02-demo.sql:/docker-entrypoint-initdb.d/02-demo.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U coursework -d personnel"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  personnel-data:

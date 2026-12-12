@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-11-27T00:00:00Z",
+  "departments": [
+    {
+      "id": 1,
+      "name": "Розробка програмного забезпечення",
+      "location": "Корпус А, каб. 301"
+    },
+    {
+      "id": 2,
+      "name": "Технічна підтримка",
+      "location": "Корпус А, каб. 205"
+    },
+    {
+      "id": 3,
+      "name": "Фінансовий відділ",
+      "location": "Корпус Б, каб. 102"
+    },
+    {
+      "id": 4,
+      "name": "Відділ кадрів",
+      "location": "Корпус Б, каб. 104"
+    },
+    {
+      "id": 5,
+      "name": "Навчальний центр",
+      "location": "Корпус В, каб. 201"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "lastName": "Коваленко",
+      "firstName": "Олена",
+      "middleName": "Петрівна",
+      "position": "Керівник розробки",
+      "salary": 58000.0,
+      "hireDate": "2020-02-03",
+      "departmentId": 1,
+      "managerId": null
+    },
+    {
+      "id": 2,
+      "lastName": "Бондар",
+      "firstName": "Андрій",
+      "middleName": "Олегович",
+      "position": "Java розробник",
+      "salary": 45000.0,
+      "hireDate": "2022-09-12",
+      "departmentId": 1,
+      "managerId": 1
+    },
+    {
+      "id": 3,
+      "lastName": "Мельник",
+      "firstName": "Ірина",
+      "middleName": "Василівна",
+      "position": "Інженер з тестування",
+      "salary": 34000.0,
+      "hireDate": "2023-04-10",
+      "departmentId": 1,
+      "managerId": 1
+    },
+    {
+      "id": 4,
+      "lastName": "Шевченко",
+      "firstName": "Максим",
+      "middleName": "Ігорович",
+      "position": "Керівник підтримки",
+      "salary": 38000.0,
+      "hireDate": "2021-03-15",
+      "departmentId": 2,
+      "managerId": null
+    },
+    {
+      "id": 5,
+      "lastName": "Ткаченко",
+      "firstName": "Марія",
+      "middleName": "Сергіївна",
+      "position": "Фахівець підтримки",
+      "salary": 26000.0,
+      "hireDate": "2024-06-17",
+      "departmentId": 2,
+      "managerId": 4
+    },
+    {
+      "id": 6,
+      "lastName": "Кравченко",
+      "firstName": "Дмитро",
+      "middleName": "Юрійович",
+      "position": "Фінансовий аналітик",
+      "salary": 41000.0,
+      "hireDate": "2020-11-02",
+      "departmentId": 3,
+      "managerId": null
+    },
+    {
+      "id": 7,
+      "lastName": "Романенко",
+      "firstName": "Наталія",
+      "middleName": "Іванівна",
+      "position": "Бухгалтер",
+      "salary": 32000.0,
+      "hireDate": "2022-01-10",
+      "departmentId": 3,
+      "managerId": 6
+    },
+    {
+      "id": 8,
+      "lastName": "Лисенко",
+      "firstName": "Оксана",
+      "middleName": "Миколаївна",
+      "position": "Інспектор з кадрів",
+      "salary": 29000.0,
+      "hireDate": "2023-08-01",
+      "departmentId": 4,
+      "managerId": null
+    }
+  ]
+}
